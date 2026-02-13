@@ -12,6 +12,9 @@
     <PackageReference Include="Microsoft.Azure.Functions.Worker.Extensions.Http" Version="3.1.0" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Remove="BadFunctionsProject.Tests/**/*.cs" />
+  </ItemGroup>
+  <ItemGroup>
     <DotNetCliToolReference Include="Microsoft.Azure.Functions.Worker.Sdk" Version="1.16.0" />
   </ItemGroup>
 </Project>
